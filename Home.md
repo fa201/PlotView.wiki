@@ -1,6 +1,6 @@
 Welcome to the PlotView wiki!
 
-# Useful stuff
+# Reference sites to reference
 ## Tkinter GUI
 * https://github.com/PySimpleGUI/PySimpleGUI
 * https://github.com/jakebrehm/ezpz-plotting
