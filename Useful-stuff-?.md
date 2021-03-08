@@ -1,7 +1,6 @@
 # Reference sites
 ## Tkinter GUI
 Read this first:
-* https://sebsauvage.net/python/gui/index_fr.html
 * https://realpython.com/the-model-view-controller-mvc-paradigm-summarized-with-legos/
 * https://sukhbinder.wordpress.com/2014/12/25/an-example-of-model-view-controller-design-pattern-with-tkinter-python/
 * https://gist.github.com/ajfigueroa/c2af555630d1db3efb5178ece728b017
