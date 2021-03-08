@@ -11,6 +11,7 @@
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter
 * https://bitbucket.org/zunzuncode/tkinterfit/src/master/
 * https://bitbucket.org/hokaze/tkinter-png/src/master/
+* https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028
 
 ## Matplotlib:
 * http://www.python-simple.com/python-matplotlib/pyplot.php
