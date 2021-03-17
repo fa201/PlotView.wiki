@@ -4,6 +4,13 @@ Read this first:
 * https://realpython.com/the-model-view-controller-mvc-paradigm-summarized-with-legos/
 * https://sukhbinder.wordpress.com/2014/12/25/an-example-of-model-view-controller-design-pattern-with-tkinter-python/
 * https://gist.github.com/ajfigueroa/c2af555630d1db3efb5178ece728b017
+* https://medium.com/swlh/python-oop-mvc-data-science-tkinter-23c3e8dab70f
+* https://gist.github.com/dogterbox/fc05970e9cb6b627f5274136c5652d6b
+* https://gist.github.com/ReddyKilowatt/5d0bfedbe9a92a8f50cd948ab51683ee
+* https://github.com/unodan/Tkinter-MVC-Example/blob/master/main.py
+* https://codereview.stackexchange.com/questions/234635/feedback-needed-for-my-first-python-tkinter-simple-mvc-list-element-to-print-to
+* https://makeapppie.com/2014/05/23/from-apple-to-raspberry-pi-a-mvc-template-for-tkinter/
+* https://www.youtube.com/watch?v=EGn2MWK5MjU
 
 Read this after:
 * https://github.com/PySimpleGUI/PySimpleGUI
