@@ -52,3 +52,9 @@ Read this after:
 * https://stackoverflow.com/questions/58444733/updating-the-color-of-embeded-matplotlib-plot-in-tkinter
 * https://stackoverflow.com/questions/30774281/update-matplotlib-plot-in-tkinter-gui
 * https://stackoverflow.com/questions/33222030/plotting-data-in-tkinter-with-matplotlib-switching-between-lists
+
+## How to filter a curve ?
+* https://leanpub.com/openintro-statistics
+* https://www.freecodecamp.org/news/what-is-a-proxy-server-in-english-please/
+* https://stackoverflow.com/questions/20618804/how-to-smooth-a-curve-in-the-right-way
+* https://stackoverflow.com/questions/28855928/python-smoothing-data/28857249
