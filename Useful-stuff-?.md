@@ -11,6 +11,7 @@ Read this first:
 * https://codereview.stackexchange.com/questions/234635/feedback-needed-for-my-first-python-tkinter-simple-mvc-list-element-to-print-to
 * https://makeapppie.com/2014/05/23/from-apple-to-raspberry-pi-a-mvc-template-for-tkinter/
 * https://www.youtube.com/watch?v=EGn2MWK5MjU
+* MVC pattern: https://www.tutorialspoint.com/python_design_patterns/python_design_patterns_model_view_controller.htm
 
 Read this after:
 * https://github.com/PySimpleGUI/PySimpleGUI
