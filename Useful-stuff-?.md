@@ -1,6 +1,11 @@
 # Reference sites
 ## Tkinter GUI
 Read this first:
+* https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class
+* https://stackoverflow.com/questions/63595470/tkinter-callbacks-to-main-module
+* https://stackoverflow.com/questions/49258049/is-tkinter-mainloop-responsible-separating-ui-from-logic
+* https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods
+* https://stackoverflow.com/questions/63544304/how-to-separate-data-from-gui-when-using-tkinter
 * https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods/7784814#7784814
 * https://realpython.com/the-model-view-controller-mvc-paradigm-summarized-with-legos/
 * https://sukhbinder.wordpress.com/2014/12/25/an-example-of-model-view-controller-design-pattern-with-tkinter-python/
