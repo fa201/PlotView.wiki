@@ -34,7 +34,7 @@ Read this after:
 * https://stackoverflow.com/questions/60139688/why-the-process-is-still-running-in-the-background
 * https://www.youtube.com/c/RamonWilliams/videos
 
-### MVC pattern
+## MVC pattern:
 * https://www.youtube.com/watch?v=ek47NMFW_mk
 
 ## Matplotlib:
