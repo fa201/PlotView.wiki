@@ -65,3 +65,6 @@ Read this after:
 * https://www.freecodecamp.org/news/what-is-a-proxy-server-in-english-please/
 * https://stackoverflow.com/questions/20618804/how-to-smooth-a-curve-in-the-right-way
 * https://stackoverflow.com/questions/28855928/python-smoothing-data/28857249
+
+## Other stuff
+* https://www.youtube.com/watch?v=PgLjwl6Br0k -> nice excel data viewer
