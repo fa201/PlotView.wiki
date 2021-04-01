@@ -1,6 +1,6 @@
 # Reference sites
 ## Tkinter GUI
-Read this first:
+### Read this first:
 * https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class
 * https://stackoverflow.com/questions/63595470/tkinter-callbacks-to-main-module
 * https://stackoverflow.com/questions/49258049/is-tkinter-mainloop-responsible-separating-ui-from-logic
@@ -16,7 +16,6 @@ Read this first:
 * https://github.com/unodan/Tkinter-MVC-Example/blob/master/main.py
 * https://codereview.stackexchange.com/questions/234635/feedback-needed-for-my-first-python-tkinter-simple-mvc-list-element-to-print-to
 * https://makeapppie.com/2014/05/23/from-apple-to-raspberry-pi-a-mvc-template-for-tkinter/
-* https://www.youtube.com/watch?v=EGn2MWK5MjU
 * MVC pattern: https://www.tutorialspoint.com/python_design_patterns/python_design_patterns_model_view_controller.htm
 
 Read this after:
@@ -33,6 +32,10 @@ Read this after:
 * https://bitbucket.org/hokaze/tkinter-png/src/master/
 * https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028
 * https://stackoverflow.com/questions/60139688/why-the-process-is-still-running-in-the-background
+* https://www.youtube.com/c/RamonWilliams/videos
+
+### MVC pattern
+* https://www.youtube.com/watch?v=ek47NMFW_mk
 
 ## Matplotlib:
 * http://www.python-simple.com/python-matplotlib/pyplot.php
