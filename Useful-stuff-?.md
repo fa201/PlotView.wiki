@@ -39,7 +39,6 @@ Read this after:
 
 ## Matplotlib:
 * http://www.python-simple.com/python-matplotlib/pyplot.php
-* http://math.mad.free.fr/depot/numpy/courbe.html
 * https://matplotlib.org/users/event_handling.html?highlight=tkinter
 * https://www.youtube.com/watch?v=Ercd-Ip5PfQ
 * https://stackoverflow.com/questions/4098131/how-to-update-a-plot-in-matplotlib
