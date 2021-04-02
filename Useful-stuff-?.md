@@ -42,7 +42,6 @@ Read this after:
 * https://matplotlib.org/users/event_handling.html?highlight=tkinter : event handling
 * https://www.youtube.com/watch?v=Ercd-Ip5PfQ
 * https://stackoverflow.com/questions/4098131/how-to-update-a-plot-in-matplotlib
-* https://stackoverflow.com/questions/11413460/how-to-update-imshow-in-matplotlib-without-overwriting-new-color-bar-or-subplot
 
 ## Matplotlib embedded in Tkinter:
 * https://stackoverflow.com/questions/58444733/updating-the-color-of-embeded-matplotlib-plot-in-tkinter
