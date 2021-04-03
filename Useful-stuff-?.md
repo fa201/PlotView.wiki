@@ -35,7 +35,10 @@ Read this after:
 * https://www.youtube.com/c/RamonWilliams/videos
 
 ### MVC pattern:
-* https://www.youtube.com/watch?v=ek47NMFW_mk
+* https://www.youtube.com/watch?v=ek47NMFW_mk: interesting calculator.
+* https://medium.com/swlh/python-oop-mvc-data-science-tkinter-23c3e8dab70f: example of MVC with tkinter 
+* https://gist.github.com/dogterbox/fc05970e9cb6b627f5274136c5652d6b
+* https://gist.github.com/ReddyKilowatt/5d0bfedbe9a92a8f50cd948ab51683ee
 
 ## Matplotlib:
 * http://www.python-simple.com/python-matplotlib/pyplot.php
