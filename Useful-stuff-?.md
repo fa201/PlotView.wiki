@@ -33,7 +33,8 @@ Read this after:
 * https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028
 * https://stackoverflow.com/questions/60139688/why-the-process-is-still-running-in-the-background
 * https://www.youtube.com/c/RamonWilliams/videos
-* https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter tooltips
+* https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter tooltip
+* http://www.voidspace.org.uk/python/weblog/arch_d7_2006_07_01.shtml tooltip
 
 ### MVC pattern:
 * https://www.youtube.com/watch?v=ek47NMFW_mk: interesting calculator.
