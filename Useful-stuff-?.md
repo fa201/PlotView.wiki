@@ -16,7 +16,6 @@
 * https://github.com/unodan/Tkinter-MVC-Example/blob/master/main.py
 * https://codereview.stackexchange.com/questions/234635/feedback-needed-for-my-first-python-tkinter-simple-mvc-list-element-to-print-to
 * https://makeapppie.com/2014/05/23/from-apple-to-raspberry-pi-a-mvc-template-for-tkinter/
-* MVC pattern: https://www.tutorialspoint.com/python_design_patterns/python_design_patterns_model_view_controller.htm
 
 Read this after:
 * https://github.com/PySimpleGUI/PySimpleGUI
@@ -41,6 +40,7 @@ Read this after:
 * https://medium.com/swlh/python-oop-mvc-data-science-tkinter-23c3e8dab70f: example of MVC with tkinter 
 * https://gist.github.com/dogterbox/fc05970e9cb6b627f5274136c5652d6b
 * https://gist.github.com/ReddyKilowatt/5d0bfedbe9a92a8f50cd948ab51683ee
+* MVC pattern: https://www.tutorialspoint.com/python_design_patterns/python_design_patterns_model_view_controller.htm
 
 ## Matplotlib:
 * http://www.python-simple.com/python-matplotlib/pyplot.php
