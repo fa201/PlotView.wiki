@@ -2,20 +2,8 @@
 ## Tkinter GUI
 ### Read this first:
 * https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class: shows interaction between a database and a GUI.
-* https://stackoverflow.com/questions/63595470/tkinter-callbacks-to-main-module
-* https://stackoverflow.com/questions/49258049/is-tkinter-mainloop-responsible-separating-ui-from-logic
-* https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods
-* https://stackoverflow.com/questions/63544304/how-to-separate-data-from-gui-when-using-tkinter
-* https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods/7784814#7784814
-* https://realpython.com/the-model-view-controller-mvc-paradigm-summarized-with-legos/
-* https://sukhbinder.wordpress.com/2014/12/25/an-example-of-model-view-controller-design-pattern-with-tkinter-python/
-* https://gist.github.com/ajfigueroa/c2af555630d1db3efb5178ece728b017
-* https://medium.com/swlh/python-oop-mvc-data-science-tkinter-23c3e8dab70f
-* https://gist.github.com/dogterbox/fc05970e9cb6b627f5274136c5652d6b
-* https://gist.github.com/ReddyKilowatt/5d0bfedbe9a92a8f50cd948ab51683ee
-* https://github.com/unodan/Tkinter-MVC-Example/blob/master/main.py
-* https://codereview.stackexchange.com/questions/234635/feedback-needed-for-my-first-python-tkinter-simple-mvc-list-element-to-print-to
-* https://makeapppie.com/2014/05/23/from-apple-to-raspberry-pi-a-mvc-template-for-tkinter/
+* https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods: shows an example of Model-View
+
 
 Read this after:
 * https://github.com/PySimpleGUI/PySimpleGUI
@@ -36,10 +24,12 @@ Read this after:
 * http://www.voidspace.org.uk/python/weblog/arch_d7_2006_07_01.shtml tooltip
 
 ### MVC pattern:
+* https://gist.github.com/ajfigueroa/c2af555630d1db3efb5178ece728b017: good example of MVC
+* https://gist.github.com/dogterbox/fc05970e9cb6b627f5274136c5652d6b: MVC again
+* https://codereview.stackexchange.com/questions/234635/feedback-needed-for-my-first-python-tkinter-simple-mvc-list-element-to-print-to
+* https://makeapppie.com/2014/05/23/from-apple-to-raspberry-pi-a-mvc-template-for-tkinter/: framework for MVC
 * https://www.youtube.com/watch?v=ek47NMFW_mk: interesting calculator.
 * https://medium.com/swlh/python-oop-mvc-data-science-tkinter-23c3e8dab70f: example of MVC with tkinter 
-* https://gist.github.com/dogterbox/fc05970e9cb6b627f5274136c5652d6b
-* https://gist.github.com/ReddyKilowatt/5d0bfedbe9a92a8f50cd948ab51683ee
 * MVC pattern: https://www.tutorialspoint.com/python_design_patterns/python_design_patterns_model_view_controller.htm
 
 ## Matplotlib:
