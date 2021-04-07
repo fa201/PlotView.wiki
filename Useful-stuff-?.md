@@ -1,7 +1,7 @@
 # Reference sites
 ## Tkinter GUI
 ### Read this first:
-* https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class
+* https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class: shows interaction between a database and a GUI.
 * https://stackoverflow.com/questions/63595470/tkinter-callbacks-to-main-module
 * https://stackoverflow.com/questions/49258049/is-tkinter-mainloop-responsible-separating-ui-from-logic
 * https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods
