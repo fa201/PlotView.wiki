@@ -41,6 +41,7 @@ Read this after:
 
 ## Matplotlib embedded in Tkinter:
 * https://gitlab.com/ilya.dubovitsky/function-approximation-methods: see update of graph.
+* https://github.com/samstorment/csv-plots: quite similar to PlotView intent.
 * https://stackoverflow.com/questions/58444733/updating-the-color-of-embeded-matplotlib-plot-in-tkinter
 * https://stackoverflow.com/questions/50398858/examples-for-embedding-matplotlib-graphs-in-tkinter
 * https://matplotlib.org/gallery/user_interfaces/embedding_in_tk_sgskip.html
