@@ -24,6 +24,7 @@ Read this after:
 * http://www.voidspace.org.uk/python/weblog/arch_d7_2006_07_01.shtml tooltip
 
 ### MVC pattern:
+* https://github.com/sametz/matplotlib-model-view-controller: exampleof MVC with tkinter and matplotlib.
 * https://gist.github.com/ajfigueroa/c2af555630d1db3efb5178ece728b017: good example of MVC
 * https://gist.github.com/dogterbox/fc05970e9cb6b627f5274136c5652d6b: MVC again
 * https://codereview.stackexchange.com/questions/234635/feedback-needed-for-my-first-python-tkinter-simple-mvc-list-element-to-print-to
