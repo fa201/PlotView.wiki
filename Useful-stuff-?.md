@@ -12,7 +12,6 @@ Read this after:
 * https://github.com/dmnfarrell/pandastable
 * https://github.com/ewanbarr/combustible-lemon
 * http://pascal.ortiz.free.fr/contents/tkinter/tkinter/index.html
-* https://github.com/sonofeft/DigiPlot
 * https://github.com/glacasellaUANDES/ScientificGraphingCalculator -> update plot ?
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter
 * https://bitbucket.org/zunzuncode/tkinterfit/src/master/
