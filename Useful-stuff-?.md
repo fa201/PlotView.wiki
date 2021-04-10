@@ -7,7 +7,7 @@
 
 Read this after:
 * https://github.com/HarshBachawat/GraphCal: update plot ?
-* https://github.com/PySimpleGUI/PySimpleGUI
+* https://github.com/ajinkyagholape1998/Graph-Maker
 * https://github.com/jakebrehm/ezpz-plotting
 * https://github.com/PacktPublishing/Tkinter-GUI-Application-Development-Cookbook
 * https://github.com/dmnfarrell/pandastable
