@@ -5,6 +5,7 @@ It is divided in following sections:
 * Useful stuff: links to sites or to projects which can be of interest.
 
 List fonts:
+
 `import tkinter as tk`
 
 `import tkinter.font`
