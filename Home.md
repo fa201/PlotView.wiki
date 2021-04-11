@@ -12,4 +12,4 @@ List fonts:
 
 `root = tk.Tk()`
 
-`font.families()`
+`tkinter.font.families()`
