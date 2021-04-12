@@ -13,9 +13,7 @@
 * https://github.com/glacasellaUANDES/ScientificGraphingCalculator -> update plot ?
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter
 * https://bitbucket.org/zunzuncode/tkinterfit/src/master/
-* https://bitbucket.org/hokaze/tkinter-png/src/master/
-* https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028
-* https://stackoverflow.com/questions/60139688/why-the-process-is-still-running-in-the-background
+* https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028: advice on tkinter.
 * https://www.youtube.com/c/RamonWilliams/videos
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter tooltip
 * http://www.voidspace.org.uk/python/weblog/arch_d7_2006_07_01.shtml tooltip
