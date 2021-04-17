@@ -5,16 +5,13 @@
 * https://github.com/HarshBachawat/GraphCal: update plot ?
 * https://github.com/ajinkyagholape1998/Graph-Maker
 * https://www.delftstack.com/fr/tutorial/tkinter-tutorial/tkinter-combobox/: ttk combobox
-* https://github.com/jakebrehm/ezpz-plotting
 * https://github.com/PacktPublishing/Tkinter-GUI-Application-Development-Cookbook
 * https://github.com/dmnfarrell/pandastable
 * https://github.com/ewanbarr/combustible-lemon
 * http://pascal.ortiz.free.fr/contents/tkinter/tkinter/index.html
-* https://github.com/glacasellaUANDES/ScientificGraphingCalculator -> update plot ?
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter
 * https://bitbucket.org/zunzuncode/tkinterfit/src/master/
 * https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028: advice on tkinter.
-* https://www.youtube.com/c/RamonWilliams/videos
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter tooltip
 * http://www.voidspace.org.uk/python/weblog/arch_d7_2006_07_01.shtml tooltip
 
@@ -25,13 +22,11 @@
 * https://makeapppie.com/2014/05/23/from-apple-to-raspberry-pi-a-mvc-template-for-tkinter/: framework for MVC
 * https://www.youtube.com/watch?v=ek47NMFW_mk: interesting calculator.
 * https://medium.com/swlh/python-oop-mvc-data-science-tkinter-23c3e8dab70f: example of MVC with tkinter 
-* MVC pattern: https://www.tutorialspoint.com/python_design_patterns/python_design_patterns_model_view_controller.htm
 
 ## Matplotlib:
 * http://www.python-simple.com/python-matplotlib/pyplot.php
 * https://matplotlib.org/users/event_handling.html?highlight=tkinter : event handling
 * https://www.youtube.com/watch?v=Ercd-Ip5PfQ
-* https://stackoverflow.com/questions/4098131/how-to-update-a-plot-in-matplotlib
 
 ## Matplotlib embedded in Tkinter:
 * https://gitlab.com/ilya.dubovitsky/function-approximation-methods: see update of graph.
