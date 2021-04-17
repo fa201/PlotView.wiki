@@ -11,6 +11,7 @@ Check the status bar after every action to ensure consistency of action and mess
 * Test input with arrows
 ### CSV files
 * Wrong format for CSV files: decimal is comma,  delimiter is tab or space, string in data, missing values, no column titles.
+* Wrong file selected: text files and binary files
 
 ## Bug correction
 * Add modal windows for errors
