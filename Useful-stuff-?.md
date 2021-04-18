@@ -6,8 +6,7 @@
 * https://github.com/ajinkyagholape1998/Graph-Maker
 * https://www.delftstack.com/fr/tutorial/tkinter-tutorial/tkinter-combobox/: ttk combobox
 * https://github.com/PacktPublishing/Tkinter-GUI-Application-Development-Cookbook
-* https://github.com/dmnfarrell/pandastable
-* https://github.com/ewanbarr/combustible-lemon
+* https://github.com/dmnfarrell/pandastable: complex GUI
 * http://pascal.ortiz.free.fr/contents/tkinter/tkinter/index.html
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter
 * https://bitbucket.org/zunzuncode/tkinterfit/src/master/
@@ -24,29 +23,13 @@
 * https://medium.com/swlh/python-oop-mvc-data-science-tkinter-23c3e8dab70f: example of MVC with tkinter 
 
 ## Matplotlib:
-* http://www.python-simple.com/python-matplotlib/pyplot.php
+* http://www.python-simple.com/python-matplotlib/pyplot.php: explanations in French.
 * https://matplotlib.org/users/event_handling.html?highlight=tkinter : event handling
-* https://www.youtube.com/watch?v=Ercd-Ip5PfQ
 
 ## Matplotlib embedded in Tkinter:
 * https://gitlab.com/ilya.dubovitsky/function-approximation-methods: see update of graph.
 * https://github.com/samstorment/csv-plots: quite similar to PlotView intent.
-* https://stackoverflow.com/questions/58444733/updating-the-color-of-embeded-matplotlib-plot-in-tkinter
-* https://stackoverflow.com/questions/50398858/examples-for-embedding-matplotlib-graphs-in-tkinter
 * https://matplotlib.org/gallery/user_interfaces/embedding_in_tk_sgskip.html
-* https://stackoverflow.com/questions/55680827/how-can-i-integrate-seaborn-plot-into-tkinter-gui
-* https://pythonprogramming.net/how-to-embed-matplotlib-graph-tkinter-gui/
-* https://stackoverflow.com/questions/52809408/python-how-to-embed-matplotlib-in-tkinter-correctly
-* https://stackoverflow.com/questions/53155949/how-to-update-a-matplotlib-embedded-into-tkinter
-* https://stackoverflow.com/questions/58702265/embedded-matplotlib-graph-in-tkinter-only-updates-with-new-data-when-g-is-pres
-* https://stackoverflow.com/questions/12124350/how-to-update-the-contents-of-a-figurecanvastkagg
-* https://stackoverflow.com/search?page=3&tab=Relevance&q=python%20tkinter%20embed%20update
-* https://stackoverflow.com/questions/41832044/matplotlib-in-a-tkinter-canvas-why-do-update-and-draw-methods-act-afterwar
-* https://stackoverflow.com/questions/25498937/embed-a-pyplot-in-a-tkinter-window-and-update-it
-* https://stackoverflow.com/questions/59700732/which-do-i-use-for-building-simple-guis-with-matplotlib-plot
-* https://stackoverflow.com/questions/58444733/updating-the-color-of-embeded-matplotlib-plot-in-tkinter
-* https://stackoverflow.com/questions/30774281/update-matplotlib-plot-in-tkinter-gui
-* https://stackoverflow.com/questions/33222030/plotting-data-in-tkinter-with-matplotlib-switching-between-lists
 
 ## How to filter a curve ?
 * https://leanpub.com/openintro-statistics
@@ -56,3 +39,7 @@
 
 ## Other stuff
 * https://www.youtube.com/watch?v=PgLjwl6Br0k -> nice excel data viewer
+
+## Ini config parser
+* https://docs.python.org/3/library/configparser.html: documentation
+* https://stackoverflow.com/questions/8884188/how-to-read-and-write-ini-file-with-python3: example
