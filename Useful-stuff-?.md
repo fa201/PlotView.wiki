@@ -13,7 +13,6 @@
 * https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028: advice on tkinter.
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter tooltip
 * http://www.voidspace.org.uk/python/weblog/arch_d7_2006_07_01.shtml tooltip
-* https://www.youtube.com/watch?v=IbpInH4q4Sg: entry validation with exception
 
 ### MVC pattern:
 * https://github.com/sametz/matplotlib-model-view-controller: exampleof MVC with tkinter and matplotlib.
