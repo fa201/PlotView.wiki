@@ -44,3 +44,10 @@
 * https://docs.python.org/3/library/configparser.html: documentation
 * https://stackoverflow.com/questions/8884188/how-to-read-and-write-ini-file-with-python3: example
 * https://stackoverflow.com/questions/24215971/parse-config-file-of-unknown-length
+
+## CSV files
+* csv sniffer to detect the format of CSV file ? https://github.com/elidickinson/csv-tools/blob/master/cleancsv.py
+* https://github.com/digitallyamar/Python-CSV-Toolkit/blob/main/merge_csv_cols.py merge CSV files
+* https://github.com/samtaylorse/csvFileManager_Python/blob/master/csvManager.py interesting approach ?
+* https://csvkit.readthedocs.io/en/latest/ CSV kit
+* https://github.com/wireservice/agate toolbox replacing pandas ?
