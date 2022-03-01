@@ -46,8 +46,14 @@
 * https://stackoverflow.com/questions/24215971/parse-config-file-of-unknown-length
 
 ## CSV files
-* csv sniffer to detect the format of CSV file ? https://github.com/elidickinson/csv-tools/blob/master/cleancsv.py
 * https://github.com/digitallyamar/Python-CSV-Toolkit/blob/main/merge_csv_cols.py merge CSV files
 * https://github.com/samtaylorse/csvFileManager_Python/blob/master/csvManager.py interesting approach ?
 * https://csvkit.readthedocs.io/en/latest/ CSV kit
 * https://github.com/wireservice/agate toolbox replacing pandas ?
+* https://stackoverflow.com/questions/15093952/how-to-use-csv-sniffer-for-2-different-csv-types
+* https://stackoverflow.com/questions/35756682/getting-csv-sniffer-to-work-with-quoted-values
+* https://www.dotnetperls.com/csv-python
+* https://www.quora.com/How-does-the-Python-CSV-Sniffer-work
+* https://www.programiz.com/python-programming/reading-csv-files
+* https://www.programiz.com/python-programming/reading-csv-files
+Print the result of sniffer (dialect) after attempting to read the CSV.
