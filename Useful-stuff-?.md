@@ -49,8 +49,6 @@
 * https://github.com/digitallyamar/Python-CSV-Toolkit/blob/main/merge_csv_cols.py merge CSV files without pandas
 * https://github.com/samtaylorse/csvFileManager_Python/blob/master/csvManager.py interesting approach ?
 * https://csvkit.readthedocs.io/en/latest/ CSV kit
-* https://github.com/wireservice/agate toolbox replacing pandas ?
-* https://www.dotnetperls.com/csv-python
 * https://www.quora.com/How-does-the-Python-CSV-Sniffer-work explanation of sniffer
 * https://www.programiz.com/python-programming/reading-csv-files
 Print the result of sniffer (dialect) after attempting to read the CSV.
