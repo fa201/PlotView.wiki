@@ -46,7 +46,7 @@
 * https://stackoverflow.com/questions/24215971/parse-config-file-of-unknown-length
 
 ## CSV files
-* https://github.com/digitallyamar/Python-CSV-Toolkit/blob/main/merge_csv_cols.py merge CSV files
+* https://github.com/digitallyamar/Python-CSV-Toolkit/blob/main/merge_csv_cols.py merge CSV files without pandas
 * https://github.com/samtaylorse/csvFileManager_Python/blob/master/csvManager.py interesting approach ?
 * https://csvkit.readthedocs.io/en/latest/ CSV kit
 * https://github.com/wireservice/agate toolbox replacing pandas ?
