@@ -50,8 +50,6 @@
 * https://github.com/samtaylorse/csvFileManager_Python/blob/master/csvManager.py interesting approach ?
 * https://csvkit.readthedocs.io/en/latest/ CSV kit
 * https://github.com/wireservice/agate toolbox replacing pandas ?
-* https://stackoverflow.com/questions/15093952/how-to-use-csv-sniffer-for-2-different-csv-types
-* https://stackoverflow.com/questions/35756682/getting-csv-sniffer-to-work-with-quoted-values
 * https://www.dotnetperls.com/csv-python
 * https://www.quora.com/How-does-the-Python-CSV-Sniffer-work
 * https://www.programiz.com/python-programming/reading-csv-files
