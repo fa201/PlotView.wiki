@@ -35,7 +35,6 @@
 ## Ini config parser
 * https://docs.python.org/3/library/configparser.html: documentation
 * https://stackoverflow.com/questions/8884188/how-to-read-and-write-ini-file-with-python3: example
-* https://stackoverflow.com/questions/24215971/parse-config-file-of-unknown-length
 
 ## CSV files
 * https://github.com/digitallyamar/Python-CSV-Toolkit/blob/main/merge_csv_cols.py merge CSV files without pandas
