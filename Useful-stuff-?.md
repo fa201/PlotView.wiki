@@ -14,14 +14,6 @@
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter tooltip
 * http://www.voidspace.org.uk/python/weblog/arch_d7_2006_07_01.shtml tooltip
 
-### MVC pattern:
-* https://github.com/sametz/matplotlib-model-view-controller: exampleof MVC with tkinter and matplotlib.
-* https://gist.github.com/ajfigueroa/c2af555630d1db3efb5178ece728b017: good example of MVC
-* https://gist.github.com/dogterbox/fc05970e9cb6b627f5274136c5652d6b: MVC again
-* https://makeapppie.com/2014/05/23/from-apple-to-raspberry-pi-a-mvc-template-for-tkinter/: framework for MVC
-* https://www.youtube.com/watch?v=ek47NMFW_mk: interesting calculator.
-* https://medium.com/swlh/python-oop-mvc-data-science-tkinter-23c3e8dab70f: example of MVC with tkinter 
-
 ## Matplotlib:
 * http://www.python-simple.com/python-matplotlib/pyplot.php: explanations in French.
 * https://matplotlib.org/users/event_handling.html?highlight=tkinter : event handling
