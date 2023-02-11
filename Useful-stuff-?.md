@@ -45,3 +45,11 @@
 Print the result of sniffer (dialect) after attempting to read the CSV.
 
 ## Filtering
+* https://www.delftstack.com/howto/python/smooth-data-in-python/ very interesting source
+* https://stackoverflow.com/questions/20618804/how-to-smooth-a-curve-in-the-right-way plenty of proposals to study
+* https://www.geeksforgeeks.org/how-to-calculate-moving-averages-in-python/ pandas moving range
+* https://www.statology.org/moving-average-python/ pandas moving range
+* https://stackoverflow.com/questions/14313510/how-to-calculate-rolling-moving-average-using-python-numpy-scipy moving average
+* https://www.ikigailabs.io/multivariate-time-series-forecasting-python/python-moving-average-numpy moving average 
+* https://towardsdatascience.com/how-to-code-different-types-of-moving-averages-in-python-4f8ed6d2416f moving average
+* https://www.mikulskibartosz.name/smoothing-time-series-in-pandas/ filtering time series
