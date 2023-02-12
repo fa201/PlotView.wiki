@@ -27,6 +27,14 @@
 * https://www.freecodecamp.org/news/what-is-a-proxy-server-in-english-please/
 * https://stackoverflow.com/questions/20618804/how-to-smooth-a-curve-in-the-right-way
 * https://stackoverflow.com/questions/28855928/python-smoothing-data/28857249
+* https://www.delftstack.com/howto/python/smooth-data-in-python/ very interesting source
+* https://stackoverflow.com/questions/20618804/how-to-smooth-a-curve-in-the-right-way plenty of proposals to study
+* https://www.geeksforgeeks.org/how-to-calculate-moving-averages-in-python/ pandas moving range
+* https://www.statology.org/moving-average-python/ pandas moving range
+* https://stackoverflow.com/questions/14313510/how-to-calculate-rolling-moving-average-using-python-numpy-scipy moving average
+* https://www.ikigailabs.io/multivariate-time-series-forecasting-python/python-moving-average-numpy moving average 
+* https://towardsdatascience.com/how-to-code-different-types-of-moving-averages-in-python-4f8ed6d2416f moving average
+* https://www.mikulskibartosz.name/smoothing-time-series-in-pandas/ filtering time series
 
 ## Other stuff
 * https://www.youtube.com/watch?v=PgLjwl6Br0k -> nice excel data viewer
@@ -42,13 +50,3 @@
 * https://www.quora.com/How-does-the-Python-CSV-Sniffer-work explanation of sniffer
 * https://www.programiz.com/python-programming/reading-csv-files
 Print the result of sniffer (dialect) after attempting to read the CSV.
-
-## Filtering
-* https://www.delftstack.com/howto/python/smooth-data-in-python/ very interesting source
-* https://stackoverflow.com/questions/20618804/how-to-smooth-a-curve-in-the-right-way plenty of proposals to study
-* https://www.geeksforgeeks.org/how-to-calculate-moving-averages-in-python/ pandas moving range
-* https://www.statology.org/moving-average-python/ pandas moving range
-* https://stackoverflow.com/questions/14313510/how-to-calculate-rolling-moving-average-using-python-numpy-scipy moving average
-* https://www.ikigailabs.io/multivariate-time-series-forecasting-python/python-moving-average-numpy moving average 
-* https://towardsdatascience.com/how-to-code-different-types-of-moving-averages-in-python-4f8ed6d2416f moving average
-* https://www.mikulskibartosz.name/smoothing-time-series-in-pandas/ filtering time series
