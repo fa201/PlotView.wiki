@@ -1,6 +1,7 @@
 # Reference sites
 ## Tkinter GUI
-* https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class: shows interaction between a database and a GUI.
+* https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class: shows interaction between a database and a GUI
+* https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028: advices on tkinter
 * https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods: shows an example of Model-View
 * https://www.delftstack.com/fr/tutorial/tkinter-tutorial/tkinter-combobox/: ttk combobox
 * https://github.com/PacktPublishing/Tkinter-GUI-Application-Development-Cookbook
@@ -8,9 +9,9 @@
 * http://pascal.ortiz.free.fr/contents/tkinter/tkinter/index.html
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter
 * https://bitbucket.org/zunzuncode/tkinterfit/src/master/
-* https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028: advice on tkinter.
-* https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter tooltip
-* http://www.voidspace.org.uk/python/weblog/arch_d7_2006_07_01.shtml tooltip
+### Tooltips
+* https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter 
+* http://www.voidspace.org.uk/python/weblog/arch_d7_2006_07_01.shtml
 
 ## Matplotlib:
 * http://www.python-simple.com/python-matplotlib/pyplot.php: explanations in French.
