@@ -35,8 +35,8 @@
 * https://towardsdatascience.com/how-to-code-different-types-of-moving-averages-in-python-4f8ed6d2416f moving average
 * https://www.mikulskibartosz.name/smoothing-time-series-in-pandas/ filtering time series
 
-## Other stuff
-* https://www.youtube.com/watch?v=PgLjwl6Br0k -> nice excel data viewer
+## Dataframe view
+* https://gist.github.com/RamonWill/0686bd8c793e2e755761a8f20a42c762 and https://www.youtube.com/watch?v=PgLjwl6Br0k
 
 ## Ini config parser
 * https://docs.python.org/3/library/configparser.html: documentation
@@ -44,8 +44,5 @@
 
 ## CSV files
 * https://github.com/digitallyamar/Python-CSV-Toolkit/blob/main/merge_csv_cols.py merge CSV files without pandas
-* https://github.com/samtaylorse/csvFileManager_Python/blob/master/csvManager.py interesting approach ?
-* https://csvkit.readthedocs.io/en/latest/ CSV kit
 * https://www.quora.com/How-does-the-Python-CSV-Sniffer-work explanation of sniffer
-* https://www.programiz.com/python-programming/reading-csv-files
-Print the result of sniffer (dialect) after attempting to read the CSV.
+* https://www.programiz.com/python-programming/reading-csv-files Print the result of sniffer (dialect) after attempting to read the CSV.
