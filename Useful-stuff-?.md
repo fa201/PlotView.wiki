@@ -9,6 +9,10 @@
 * http://pascal.ortiz.free.fr/contents/tkinter/tkinter/index.html
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter
 * https://bitbucket.org/zunzuncode/tkinterfit/src/master/
+### Matplotlib embedded in Tkinter:
+* https://gitlab.com/ilya.dubovitsky/function-approximation-methods: see update of graph.
+* https://github.com/samstorment/csv-plots: quite similar to PlotView intent.
+* https://matplotlib.org/gallery/user_interfaces/embedding_in_tk_sgskip.html
 ### Tooltips
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter 
 * http://www.voidspace.org.uk/python/weblog/arch_d7_2006_07_01.shtml
@@ -16,11 +20,6 @@
 ## Matplotlib:
 * http://www.python-simple.com/python-matplotlib/pyplot.php: explanations in French.
 * https://matplotlib.org/users/event_handling.html?highlight=tkinter : event handling
-
-## Matplotlib embedded in Tkinter:
-* https://gitlab.com/ilya.dubovitsky/function-approximation-methods: see update of graph.
-* https://github.com/samstorment/csv-plots: quite similar to PlotView intent.
-* https://matplotlib.org/gallery/user_interfaces/embedding_in_tk_sgskip.html
 
 ## How to filter a curve ?
 * https://leanpub.com/openintro-statistics
