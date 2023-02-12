@@ -11,7 +11,6 @@
 * https://bitbucket.org/zunzuncode/tkinterfit/src/master/
 ### Matplotlib embedded in Tkinter:
 * https://gitlab.com/ilya.dubovitsky/function-approximation-methods: see update of graph.
-* https://github.com/samstorment/csv-plots: quite similar to PlotView intent.
 * https://matplotlib.org/gallery/user_interfaces/embedding_in_tk_sgskip.html
 ### Tooltips
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter 
