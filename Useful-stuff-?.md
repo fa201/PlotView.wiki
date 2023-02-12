@@ -2,7 +2,6 @@
 ## Tkinter GUI
 * https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class: shows interaction between a database and a GUI.
 * https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods: shows an example of Model-View
-* https://github.com/HarshBachawat/GraphCal: update plot ?
 * https://github.com/ajinkyagholape1998/Graph-Maker
 * https://www.delftstack.com/fr/tutorial/tkinter-tutorial/tkinter-combobox/: ttk combobox
 * https://github.com/PacktPublishing/Tkinter-GUI-Application-Development-Cookbook
