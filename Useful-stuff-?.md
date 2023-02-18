@@ -21,7 +21,6 @@
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter check Eric Bethke's proposal corrected by Sandeep SD.
 
 ## Matplotlib:
-* http://www.python-simple.com/python-matplotlib/pyplot.php: explanations in French.
 * https://matplotlib.org/users/event_handling.html?highlight=tkinter : event handling
 
 ## How to filter a curve ?
