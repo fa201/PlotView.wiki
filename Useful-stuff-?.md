@@ -1,6 +1,5 @@
-# Reference sites
-## Tkinter GUI
-### Documentation
+# Tkinter GUI
+## Documentation
 * https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class: shows interaction between a database and a GUI
 * https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028: advices on tkinter
 * https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods: shows an example of Model-View
@@ -11,19 +10,19 @@
 * https://github.com/PacktPublishing/Python-GUI-Programming-with-Tkinter-2E to be checked
 * https://www.delftstack.com/fr/tutorial/tkinter-tutorial/tkinter-combobox/: ttk combobox
 * https://github.com/PacktPublishing/Tkinter-GUI-Application-Development-Cookbook
-### Code examples
+## Code examples
 * https://github.com/dmnfarrell/pandastable: complex GUI
 * https://bitbucket.org/zunzuncode/tkinterfit/src/master/
-### Matplotlib embedded in Tkinter:
+## Matplotlib embedded in Tkinter:
 * https://gitlab.com/ilya.dubovitsky/function-approximation-methods: see update of graph.
 * https://matplotlib.org/gallery/user_interfaces/embedding_in_tk_sgskip.html
-### Tooltips
+## Tooltips
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter check Eric Bethke's proposal corrected by Sandeep SD.
 
-## Matplotlib:
+# Matplotlib:
 * https://matplotlib.org/users/event_handling.html?highlight=tkinter : event handling
 
-## How to filter a curve ?
+# How to filter a curve ?
 * https://leanpub.com/openintro-statistics
 * https://www.freecodecamp.org/news/what-is-a-proxy-server-in-english-please/
 * https://stackoverflow.com/questions/20618804/how-to-smooth-a-curve-in-the-right-way
@@ -37,13 +36,13 @@
 * https://towardsdatascience.com/how-to-code-different-types-of-moving-averages-in-python-4f8ed6d2416f moving average
 * https://www.mikulskibartosz.name/smoothing-time-series-in-pandas/ filtering time series
 
-## Dataframe view
+# Dataframe view
 * https://gist.github.com/RamonWill/0686bd8c793e2e755761a8f20a42c762 and https://www.youtube.com/watch?v=PgLjwl6Br0k
 
-## Ini config parser
+# Ini config parser
 * https://docs.python.org/3/library/configparser.html: documentation
 * https://stackoverflow.com/questions/8884188/how-to-read-and-write-ini-file-with-python3: example
 
-## CSV files
+# CSV files
 * https://www.quora.com/How-does-the-Python-CSV-Sniffer-work explanation of sniffer
 * https://www.programiz.com/python-programming/reading-csv-files Print the result of sniffer (dialect) after attempting to read the CSV.
