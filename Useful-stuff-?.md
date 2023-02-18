@@ -3,6 +3,11 @@
 * https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class: shows interaction between a database and a GUI
 * https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028: advices on tkinter
 * https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods: shows an example of Model-View
+* https://github.com/tecladocode/gui-development-tkinter-course to be checked
+* https://github.com/Miraj50/Awesome-Tkinter-Apps to be checked
+* https://github.com/PacktPublishing/Tkinter-GUI-Application-Development-Blueprints-Second-Edition to be checked
+* https://github.com/PacktPublishing/Tkinter-GUI-Application-Development-Cookbook to be checked
+* https://github.com/PacktPublishing/Python-GUI-Programming-with-Tkinter-2E to be checked
 * https://www.delftstack.com/fr/tutorial/tkinter-tutorial/tkinter-combobox/: ttk combobox
 * https://github.com/PacktPublishing/Tkinter-GUI-Application-Development-Cookbook
 * https://github.com/dmnfarrell/pandastable: complex GUI
