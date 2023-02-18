@@ -47,6 +47,5 @@
 * https://stackoverflow.com/questions/8884188/how-to-read-and-write-ini-file-with-python3: example
 
 ## CSV files
-* https://github.com/digitallyamar/Python-CSV-Toolkit/blob/main/merge_csv_cols.py merge CSV files without pandas
 * https://www.quora.com/How-does-the-Python-CSV-Sniffer-work explanation of sniffer
 * https://www.programiz.com/python-programming/reading-csv-files Print the result of sniffer (dialect) after attempting to read the CSV.
