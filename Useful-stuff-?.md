@@ -18,8 +18,7 @@
 * https://gitlab.com/ilya.dubovitsky/function-approximation-methods: see update of graph.
 * https://matplotlib.org/gallery/user_interfaces/embedding_in_tk_sgskip.html
 ### Tooltips
-* https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter 
-* http://www.voidspace.org.uk/python/weblog/arch_d7_2006_07_01.shtml
+* https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter check Eric Bethke's proposal corrected by Sandeep SD.
 
 ## Matplotlib:
 * http://www.python-simple.com/python-matplotlib/pyplot.php: explanations in French.
