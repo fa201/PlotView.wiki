@@ -1,5 +1,6 @@
 # Reference sites
 ## Tkinter GUI
+### Documentation
 * https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class: shows interaction between a database and a GUI
 * https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028: advices on tkinter
 * https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods: shows an example of Model-View
@@ -10,9 +11,8 @@
 * https://github.com/PacktPublishing/Python-GUI-Programming-with-Tkinter-2E to be checked
 * https://www.delftstack.com/fr/tutorial/tkinter-tutorial/tkinter-combobox/: ttk combobox
 * https://github.com/PacktPublishing/Tkinter-GUI-Application-Development-Cookbook
+### Code examples
 * https://github.com/dmnfarrell/pandastable: complex GUI
-* http://pascal.ortiz.free.fr/contents/tkinter/tkinter/index.html
-* https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter
 * https://bitbucket.org/zunzuncode/tkinterfit/src/master/
 ### Matplotlib embedded in Tkinter:
 * https://gitlab.com/ilya.dubovitsky/function-approximation-methods: see update of graph.
