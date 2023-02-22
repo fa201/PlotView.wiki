@@ -19,6 +19,12 @@
 ## Tooltips
 * https://stackoverflow.com/questions/3221956/how-do-i-display-tooltips-in-tkinter check Eric Bethke's proposal corrected by Sandeep SD.
 
+## Organizing code
+* https://stackoverflow.com/questions/16115378/tkinter-example-code-for-multiple-windows-why-wont-buttons-load-correctly different GUI parts in different classes.
+* https://stackoverflow.com/questions/17466561/best-way-to-structure-a-tkinter-application check Bryan Oakley's answer.
+
+
+
 # Matplotlib:
 * https://matplotlib.org/users/event_handling.html?highlight=tkinter : event handling
 
