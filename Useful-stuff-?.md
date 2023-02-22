@@ -21,7 +21,7 @@
 
 ## Organizing code
 * https://stackoverflow.com/questions/16115378/tkinter-example-code-for-multiple-windows-why-wont-buttons-load-correctly different GUI parts in different classes.
-* https://stackoverflow.com/questions/17466561/best-way-to-structure-a-tkinter-application check Bryan Oakley's answer.
+* https://stackoverflow.com/questions/17466561/best-way-to-structure-a-tkinter-application check Bryan Oakley's answer to create one class for each GUI area.
 
 
 
