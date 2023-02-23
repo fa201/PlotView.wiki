@@ -1,6 +1,5 @@
 # Tkinter GUI
 ## Documentation
-* https://stackoverflow.com/questions/48858446/tkinter-how-to-pass-instance-variable-to-another-class: shows interaction between a database and a GUI
 * https://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028: advices on tkinter
 * https://stackoverflow.com/questions/7782425/tkinter-and-gui-programming-methods: shows an example of Model-View
 * https://github.com/tecladocode/gui-development-tkinter-course to be checked
