@@ -22,7 +22,10 @@
 * https://stackoverflow.com/questions/16115378/tkinter-example-code-for-multiple-windows-why-wont-buttons-load-correctly different GUI parts in different classes.
 * https://stackoverflow.com/questions/17466561/best-way-to-structure-a-tkinter-application check Bryan Oakley's answer to create one class for each GUI area.
 
-
+### Composition
+* https://python-patterns.guide/gang-of-four/composition-over-inheritance/ high level
+* https://realpython.com/inheritance-composition-python/ 
+* https://python.developpez.com/tutoriels/composition-programmes/abstraction-donnees/
 
 # Matplotlib:
 * https://matplotlib.org/users/event_handling.html?highlight=tkinter : event handling
