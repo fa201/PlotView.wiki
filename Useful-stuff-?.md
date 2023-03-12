@@ -9,6 +9,11 @@
 * https://github.com/PacktPublishing/Python-GUI-Programming-with-Tkinter-2E to be checked
 * https://www.delftstack.com/fr/tutorial/tkinter-tutorial/tkinter-combobox/: ttk combobox
 * https://github.com/PacktPublishing/Tkinter-GUI-Application-Development-Cookbook
+* https://stackoverflow.com/questions/4140437/interactively-validating-entry-widget-content-in-tkinter entry validation
+* https://tkdocs.com/shipman/entry-validation.html entry validation (Shipman)
+* https://pythonguides.com/python-tkinter-validation/ entry validation
+* http://tkinter.fdex.eu/doc/entw.html#validation entry validation
+
 ## Code examples
 * https://github.com/dmnfarrell/pandastable: complex GUI
 * https://bitbucket.org/zunzuncode/tkinterfit/src/master/
