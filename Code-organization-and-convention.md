@@ -33,3 +33,15 @@ Always with UPPER CASE.
 * Label -> `lbl`
 * Related to a directory -> `_dir`
 * Related to a file -> `_file`
+
+
+ 
+read / write: apply to files only
+get / set: apply
+curve: apply to CSV curves or Curve objects
+ 
+Curve objects:
+* input_points: point data read from CSV file.
+* points: point data ready for plotting after a possible processing (offset, shift, etc.)
+* is_shown: flag for visibility of curve on plot
+* line_color, line_width, line_style, line_marker
