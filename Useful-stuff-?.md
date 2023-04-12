@@ -59,3 +59,12 @@
 # CSV files
 * https://www.quora.com/How-does-the-Python-CSV-Sniffer-work explanation of sniffer
 * https://www.programiz.com/python-programming/reading-csv-files Print the result of sniffer (dialect) after attempting to read the CSV.
+
+# Fonts
+List fonts: note that the fonts are those of the OS not of tkinter.
+```
+import tkinter as tk
+import tkinter.font
+root = tk.Tk()
+tkinter.font.families()
+```
