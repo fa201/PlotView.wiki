@@ -7,7 +7,8 @@ An attempt is made to get cleaner code to reduce chances to get lost in my own c
 PEP-8 limits of 80 characters for code or 72 characters for docstrings are not considered.
 
 ## Functions
-Always start with a verb followed by nouns and additional information if needed. Names of instances must not be used, instead the descriptives names of the object should be used. -> `GUI` or `Application` for root window.
+Always start with a verb followed by nouns and additional information if needed.
+Names of instances must not be used, instead the descriptives names of the object should be used -> `GUI` or `Application` for root window.
 
 ### Start of name
 * Change message of status -> `set_`
