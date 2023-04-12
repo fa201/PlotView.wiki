@@ -8,7 +8,7 @@ PEP-8 limits of 80 characters for code or 72 characters for docstrings are not c
 
 ## Functions
 Always start with a verb followed by nouns and additional information if needed.
-Names of instances must not be used, instead the descriptives names of the object should be used -> `GUI` or `Application` for root window.
+Names of instances must not be used, instead the descriptives names of the object should be used -> `application` for root window.
 
 ### Start of name
 * Change message of status -> `set_`
