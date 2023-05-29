@@ -68,3 +68,6 @@ import tkinter.font
 root = tk.Tk()
 tkinter.font.families()
 ```
+
+# RST files
+https://stackoverflow.com/questions/2581466/how-to-render-rst-files-in-a-markdown-or-html-format
