@@ -38,7 +38,21 @@ Always with UPPER CASE. Defined in Constants class
 * Listbox -> `lbx`
 * tkMessageBox -> `mbx`
 * Checkbutton -> `cbn`
-* Checkbutton -> `cbn`
+* Radiobutton -> `rbn`
+* Button -> `btn`
+* Menubutton -> `mbn`
+* text -> `txt`
+* Frame -> `frm`
+* Labelframe -> `lfm`
+* Input -> `inp`
+* Notebook -> `ntb`
+* Frame -> `frm`
+* Canva -> `cva`
+* Scale -> `scl`
+* Panedwindow -> `pwn`
+* Frame -> `frm`
+* Progressbar -> `pbr`
+* Scrollbar -> `sbr`
 
 ### End of name
 * Related to a directory -> `_dir`
