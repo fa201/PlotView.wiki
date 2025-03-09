@@ -30,12 +30,17 @@ Names of instances must not be used, instead the descriptives names of the objec
 ### Constants
 Always with UPPER CASE. Defined in Constants class
 
-### End of name
-* Frame or Labelframe -> `_frame`
-* Button -> `_btn`
-* Checkbox -> `_cbox`
-* Radio button -> `_radio`
+### End of name for widgets
 * Label -> `lbl`
+* Entry -> `ent`
+* Spinbox -> `sbx`
+* Combobox -> `cbx`
+* Listbox -> `lbx`
+* tkMessageBox -> `mbx`
+* Checkbutton -> `cbn`
+* Checkbutton -> `cbn`
+
+### End of name
 * Related to a directory -> `_dir`
 * Related to a file -> `_file`
 
